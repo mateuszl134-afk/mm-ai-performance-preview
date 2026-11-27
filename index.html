@@ -690,12 +690,18 @@
             box-shadow: 0 0 0 5px #232f49;
         }
 
+        @media (min-height: 860px) and (min-width: 900px) {
+            .logo-wrapper {
+                --logo-h: min(74vh, 720px, calc(86vw * 1232 / 1085));
+                --logo-h: min(74dvh, 720px, calc(86vw * 1232 / 1085));
+            }
+        }
+
         @media (orientation: portrait) {
             .site-intro video {
                 width: 100%;
-                height: auto;
+                height: min(100dvh, calc(86vw * 1080 / 742));
                 max-height: 100%;
-                aspect-ratio: 1 / 1;
                 object-fit: cover;
             }
         }
