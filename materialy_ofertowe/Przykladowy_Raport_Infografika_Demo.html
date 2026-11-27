@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DemoGarden.pl — Audyt Marki 360° i Strategia Wzrostu 2027–2029</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F1F5F9;
+            color: #0F172A;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 420px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 360px;
+            }
+        }
+        .chart-container-tall {
+            position: relative;
+            width: 100%;
+            max-width: 780px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 380px;
+            max-height: 460px;
+        }
+        @media (min-width: 768px) {
+            .chart-container-tall {
+                height: 420px;
+            }
+        }
+        .nav-pill.active {
+            background-color: #10B981;
+            color: #FFFFFF;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+        }
+        .material-card {
+            background-color: #FFFFFF;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.06), 0 2px 4px -2px rgba(15, 23, 42, 0.04);
+            border: 1px solid #E2E8F0;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .material-card:hover {
+            box-shadow: 0 12px 20px -4px rgba(15, 23, 42, 0.1);
+        }
+    </style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style id="mm-demo-branding-css">
+  .mm-demo-watermark {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9998;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .mm-demo-watermark span {
+    transform: rotate(-28deg);
+    font-size: clamp(1.4rem, 3.8vw, 3.2rem);
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(17, 24, 39, 0.055);
+    white-space: nowrap;
+    user-select: none;
+    border: 3px solid rgba(17, 24, 39, 0.06);
+    padding: 0.55rem 1.8rem;
+    border-radius: 12px;
+  }
+  .mm-demo-topbar {
+    position: relative;
+    z-index: 60;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 0.75rem 5%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .mm-brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    text-decoration: none;
+    color: #111827;
+  }
+  .mm-brand-lockup img { height: 44px; width: auto; display: block; }
+  .mm-brand-text { display: flex; flex-direction: column; line-height: 1.2; }
+  .mm-brand-slogan { font-size: 0.88rem; font-weight: 800; color: #000000; letter-spacing: -0.2px; }
+  .mm-brand-sig { font-family: 'Caveat', cursive; font-size: 1.35rem; font-weight: 700; color: #111827; }
+  .mm-demo-badge-group { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+  .mm-demo-pill {
+    font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+    padding: 0.35rem 0.75rem; border-radius: 999px; background: #fef3c7; color: #92400e; border: 1px solid #fcd34d;
+  }
+  .mm-demo-back {
+    font-size: 0.82rem; font-weight: 700; color: #111827; text-decoration: none;
+    padding: 0.38rem 0.85rem; border-radius: 8px; border: 1px solid #d1d5db; background: #f9fafb;
+  }
+  .mm-demo-back:hover { background: #f3f4f6; }
+  .mm-demo-footer {
+    margin-top: 3rem; padding: 1.75rem 5%; background: #ffffff; border-top: 1px solid #e5e7eb;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+</style>
+
+</head>
+<body class="antialiased selection:bg-emerald-500 selection:text-white">
+
+<div class="mm-demo-watermark" aria-hidden="true"><span>PRZYKŁAD DEMONSTRACYJNY • ZANONIMIZOWANO</span></div>
+<div class="mm-demo-topbar">
+  <a href="../strategia.html" class="mm-brand-lockup">
+    <img src="../logo_tight.svg" alt="M&M Ai PERFORMANCE">
+    <span class="mm-brand-text">
+      <span class="mm-brand-slogan">„To człowiek jest sterem. AI jest narzędziem.”</span>
+      <span class="mm-brand-sig">~ Martyna &amp; Mateusz • M&amp;M Ai PERFORMANCE</span>
+    </span>
+  </a>
+  <div class="mm-demo-badge-group">
+    <span class="mm-demo-pill">Przykład demonstracyjny • Dane zanonimizowane</span>
+    <a href="../strategia.html" class="mm-demo-back">← Wróć do Filaru 03</a>
+  </div>
+</div>
+
+
+    <nav class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-emerald-500 text-slate-950 font-black text-lg shadow">R</span>
+                    <div>
+                        <span class="font-extrabold tracking-tight text-white text-base sm:text-lg">DemoGarden<span class="text-emerald-400">.PL</span></span>
+                        <span class="hidden md:inline-block text-xs text-slate-400 ml-2 border-l border-slate-700 pl-2">Audyt &amp; Strategia 2027–2029</span>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-1 sm:space-x-2 overflow-x-auto py-1 text-xs sm:text-sm font-medium">
+                    <a href="#diagnoza" class="nav-pill px-3 py-1.5 rounded-full text-slate-300 hover:text-white transition whitespace-nowrap">1. Ocena 59,3 pkt</a>
+                    <a href="#rynek" class="nav-pill px-3 py-1.5 rounded-full text-slate-300 hover:text-white transition whitespace-nowrap">2. Rynek i WZ</a>
+                    <a href="#konkurencja" class="nav-pill px-3 py-1.5 rounded-full text-slate-300 hover:text-white transition whitespace-nowrap">3. Klienci i LTV</a>
+                    <a href="#budzet" class="nav-pill px-3 py-1.5 rounded-full text-slate-300 hover:text-white transition whitespace-nowrap">4. Budżet i Kampanie</a>
+                    <a href="#wdrozenie" class="nav-pill px-3 py-1.5 rounded-full text-slate-300 hover:text-white transition whitespace-nowrap">5. Plan 12M</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-gradient-to-br from-slate-950 via-emerald-950 to-slate-900 text-white pt-12 pb-16 border-b-4 border-emerald-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-center gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">demo-partner Sp. z o.o. • Łódź</span>
+                <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-500/20 text-amber-300 border border-amber-500/40">Stan audytu: Listopad 2026</span>
+                <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-lime-500/20 text-lime-300 border border-lime-500/40">[Wyróżnienie branżowe — zanonimizowane]</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7">
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight mb-4">
+                        Od silnego specjalisty lokalnego do <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-lime-300">krajowego lidera robotyki ogrodowej</span>
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-6">
+                        DemoGarden.pl posiada unikalną w Polsce kombinację autoryzowanego serwisu marek bezprzewodowych (Segway Navimow, TerraMow, Roborock, Mammotion), 15 lat praktyki ogrodniczej, poligonu testowego <strong>1 300 m²</strong> oraz narzędzia <strong>Doradca AI [Demo]</strong>. Kluczem do bezpiecznego skalowania jest usunięcie barier prawnych (Omnibus/RRSO/RODO) i UX w ciągu 30 dni przed wiosennym szczytem 2027 r.
+                    </p>
+                    <div class="flex flex-wrap gap-3 text-sm">
+                        <div class="bg-slate-800/80 border border-slate-700 px-4 py-2.5 rounded-xl flex items-center gap-2">
+                            <span class="text-emerald-400 font-bold">✓</span>
+                            <span>Autoryzowany serwis gwarancyjny Segway (3 lata)</span>
+                        </div>
+                        <div class="bg-slate-800/80 border border-slate-700 px-4 py-2.5 rounded-xl flex items-center gap-2">
+                            <span class="text-lime-400 font-bold">✓</span>
+                            <span>Poligon 1 300 m² + Doradca AI [Demo]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                    <div class="bg-slate-900/90 border-2 border-emerald-500/60 rounded-2xl p-5 shadow-xl">
+                        <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-1">Ocena Audytowa Marki</div>
+                        <div class="text-4xl sm:text-5xl font-black text-white">59,3<span class="text-xl text-slate-400 font-bold">/100</span></div>
+                        <div class="mt-2 text-xs text-slate-300">Tylko <strong class="text-lime-300">0,7 pkt</strong> do progu dojrzałego gracza PL (cel 2027: <strong>75+ pkt</strong>)</div>
+                    </div>
+
+                    <div class="bg-slate-900/90 border border-slate-700 rounded-2xl p-5 shadow-xl">
+                        <div class="text-xs font-bold uppercase tracking-wider text-lime-400 mb-1">Impuls Popytu (Łódzkie)</div>
+                        <div class="text-3xl sm:text-4xl font-black text-white">22 738</div>
+                        <div class="mt-2 text-xs text-slate-300">Decyzji WZ na domy jednorodzinne w 2025 r. (<strong class="text-emerald-400">+155% r/r</strong>)</div>
+                    </div>
+
+                    <div class="bg-slate-900/90 border border-slate-700 rounded-2xl p-5 shadow-xl">
+                        <div class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-1">Reputacja i Zaufanie</div>
+                        <div class="text-3xl sm:text-4xl font-black text-white">4,9<span class="text-xl text-amber-400">★</span></div>
+                        <div class="mt-2 text-xs text-slate-300">Google Maps (80 opinii) oraz <strong class="text-white">98,1–99,5%</strong> Allegro Super Sprzedawca</div>
+                    </div>
+
+                    <div class="bg-slate-900/90 border border-slate-700 rounded-2xl p-5 shadow-xl">
+                        <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-1">Rekomendowany Budżet</div>
+                        <div class="text-3xl sm:text-4xl font-black text-white">19 tys.<span class="text-sm text-slate-400 font-normal">/mc</span></div>
+                        <div class="mt-2 text-xs text-slate-300">Wariant Zrównoważony (228 tys./rok; modelowy MER brutto <strong class="text-lime-300">9,81x</strong>)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-16">
+
+        <section id="diagnoza" class="scroll-mt-20 space-y-8">
+            <div class="border-l-4 border-emerald-500 pl-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-600">Sekcja 01 • Diagnoza 360° i Architektura Marki</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Kondycja marki (59,3 / 100 pkt) i krytyczne blokery wzrostu</h2>
+                <p class="text-slate-600 mt-2 max-w-4xl leading-relaxed">
+                    Przeprowadzony w 10 ważonych wymiarach audyt ujawnia wyraźną asymetrię: zaplecze techniczne, reputacja serwisowa i oferta nowoczesnych robotów bezprzewodowych plasują spółkę w ścisłej krajowej czołówce, natomiast zgodność prawna e-commerce, kontrola jakości kart produktowych oraz brak systematycznego performance marketingu zaniżają wynik ogólny i blokują skalowanie.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="material-card p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-lg font-bold text-slate-900">Ocena w 10 wymiarach audytowych (skala 0–10)</h3>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">Średnia ważona: 59,3 pkt</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-4">
+                            Najwyżej punktowane są <strong>Reputacja (8,4)</strong> i <strong>Oferta produktowa (8,2)</strong>. Natychmiastowej interwencji wymagają <strong>Kampanie płatne (3,5)</strong>, <strong>Zgodność prawna (3,8)</strong> oraz <strong>Social Media i wideo (4,2)</strong>.
+                        </p>
+                    </div>
+                    <div class="chart-container-tall">
+                        <canvas id="auditBarChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="material-card p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-lg font-bold text-slate-900">Profil Dojrzałości: Stan XI 2026 vs Cel XI 2027</h3>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-lime-100 text-lime-800">Potencjał: +17,2 pkt</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-4">
+                            Domknięcie długu prawnego, naprawa UX na kartach TOP 30 robotów, wdrożenie CRM/retencji oraz uruchomienie Wariantu Zrównoważonego przesuwa markę z <strong>59,3 pkt</strong> na poziom <strong>76,5 pkt</strong> w ciągu 12 miesięcy.
+                        </p>
+                    </div>
+                    <div class="chart-container-tall">
+                        <canvas id="auditRadarChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="material-card p-6">
+                <h3 class="text-lg font-bold text-slate-900 mb-1">Architektura ekosystemu demo-partner Sp. z o.o. — diagnoza synergii i rozmycia</h3>
+                <p class="text-sm text-slate-600 mb-6">
+                    Spółka zarządza trzema komplementarnymi markami pod wspólnym numerem telefonu (<code class="bg-slate-100 px-1.5 py-0.5 rounded text-slate-800">+48 000 000 000</code>), lecz obecnie niespójnie zarządza ich granicami asortymentowymi i godzinami pracy.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                    <div class="rounded-xl border-2 border-emerald-500 bg-emerald-50/50 p-5">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700">Filar Główny • E-commerce &amp; Serwis</span>
+                            <span class="text-xl">🤖</span>
+                        </div>
+                        <h4 class="text-lg font-extrabold text-slate-900">DemoGarden.pl</h4>
+                        <p class="text-xs text-slate-600 mt-1 mb-3">Salon: Łódź, [Adres Showroomu — zanonimizowany] • Pn–Pt 8:00–16:00 (Sobota zamknięte)</p>
+                        <ul class="text-xs space-y-1.5 text-slate-700">
+                            <li><strong>+</strong> Autoryzowany serwis Segway Navimow i TerraMow, dealer Roborock</li>
+                            <li><strong>+</strong> 54–59 modeli bezprzewodowych, poligon 1 300 m², Doradca AI [Demo]</li>
+                            <li><strong>−</strong> Rozmycie: sprzedaż złączek i zgrzewarek pod logo DemoGarden na Allegro/OLX</li>
+                        </ul>
+                    </div>
+
+                    <div class="rounded-xl border border-lime-400 bg-lime-50/40 p-5">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-lime-700">Filar Usługowy • Projekt &amp; Trawnik</span>
+                            <span class="text-xl">🌱</span>
+                        </div>
+                        <h4 class="text-lg font-extrabold text-slate-900">demo-partner.example</h4>
+                        <p class="text-xs text-slate-600 mt-1 mb-3">Aglomeracja Łódzka • Pn–Pt 8:00–18:00, Sob 9:00–14:00 (5,0★ Google)</p>
+                        <ul class="text-xs space-y-1.5 text-slate-700">
+                            <li><strong>+</strong> 15+ lat doświadczenia w zakładaniu i pielęgnacji ogrodów</li>
+                            <li><strong>+</strong> Naturalny dostęp do inwestorów budujących domy od zera</li>
+                            <li><strong>!</strong> Rekomendacja: wspólny pakiet <em>„Ogród Bezobsługowy 360°”</em></li>
+                        </ul>
+                    </div>
+
+                    <div class="rounded-xl border border-sky-300 bg-sky-50/40 p-5">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-sky-700">Filar Techniczny • Nawadnianie</span>
+                            <span class="text-xl">💧</span>
+                        </div>
+                        <h4 class="text-lg font-extrabold text-slate-900">[Marka Siostrzana Demo].pl</h4>
+                        <p class="text-xs text-slate-600 mt-1 mb-3">Ten sam adres: Łódź, [Adres Showroomu — zanonimizowany] • Systemy automatyczne</p>
+                        <ul class="text-xs space-y-1.5 text-slate-700">
+                            <li><strong>+</strong> Wysoka synergia przy projektowaniu obrzeży i zraszaczy pod robota</li>
+                            <li><strong>−</strong> Złączki za 2,40–4,99 zł i zgrzewarki mieszają się dziś z ofertą DemoGarden</li>
+                            <li><strong>!</strong> Rekomendacja: pełne rozdzielenie kont Allegro/OLX w Q1–Q2 2027</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rounded-2xl bg-red-950 text-white p-6 sm:p-8 shadow-xl border border-red-800">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-red-500/20 text-red-300 border border-red-500/40 text-xs font-bold uppercase tracking-wider mb-2">Bramka Bezpieczeństwa • Dni 1–30</span>
+                        <h3 class="text-xl sm:text-2xl font-extrabold">5 krytycznych barier prawnych i UX do usunięcia przed skalowaniem reklam</h3>
+                    </div>
+                    <div class="text-xs sm:text-sm bg-red-900/70 border border-red-700 px-4 py-3 rounded-xl text-red-100 max-w-sm">
+                        <strong>Zasada Gatekeeping:</strong> Kierowanie płatnego ruchu przed naprawą poniższych uchybień grozi karami UOKiK/IH i utratą 30–40% konwersji.
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 text-xs">
+                    <div class="bg-red-900/50 border border-red-700/70 rounded-xl p-4">
+                        <div class="text-amber-300 font-extrabold uppercase mb-1">1. Dyrektywa Omnibus</div>
+                        <p class="text-red-100 leading-relaxed">Odznaka <strong>-13%</strong> liczona od ceny regularnej (8 599 zł) zamiast najniższej z 30 dni (7 999 zł = realnie <strong>-6,36%</strong>) + brak etykiet 30-dniowych na listingach.</p>
+                    </div>
+                    <div class="bg-red-900/50 border border-red-700/70 rounded-xl p-4">
+                        <div class="text-amber-300 font-extrabold uppercase mb-1">2. Raty 10x0% i CCD2</div>
+                        <p class="text-red-100 leading-relaxed">Brak przykładu reprezentatywnego i wartości RRSO na stronie promocji oraz na podstronie <code class="text-white">/raty-2/</code> (wymóg ustawy i dyrektywy CCD2).</p>
+                    </div>
+                    <div class="bg-red-900/50 border border-red-700/70 rounded-xl p-4">
+                        <div class="text-amber-300 font-extrabold uppercase mb-1">3. Ryzyko RODO w Serwisie</div>
+                        <p class="text-red-100 leading-relaxed">Formularz serwisowy WWW zbiera bezpośrednio <strong>Login i Hasło</strong> klienta do aplikacji robota zamiast bezpiecznego współdzielenia dostępu.</p>
+                    </div>
+                    <div class="bg-red-900/50 border border-red-700/70 rounded-xl p-4">
+                        <div class="text-amber-300 font-extrabold uppercase mb-1">4. Regulamin i Retencja</div>
+                        <p class="text-red-100 leading-relaxed">Link do zlikwidowanej w VII 2025 platformy ODR, błąd szablonu „Pośrednik” oraz zapis o <strong>kasowaniu kont klientów po 30 dniach</strong> niszczący CRM.</p>
+                    </div>
+                    <div class="bg-red-900/50 border border-red-700/70 rounded-xl p-4">
+                        <div class="text-amber-300 font-extrabold uppercase mb-1">5. Karty Produktów i UX</div>
+                        <p class="text-red-100 leading-relaxed"><em>Gwarancja: Brak danych</em> przy modelu za 7 490 zł, sprzeczne nachylenia (45% vs 80%), zepsuty timer <code class="text-white">--</code>, 7 etykiet na kafelku i tekst Mammotion na stronie Segway.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="rynek" class="scroll-mt-20 space-y-8">
+            <div class="border-l-4 border-lime-500 pl-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Sekcja 02 • Makrootoczenie, Trendy i Sezonowość</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Rewolucja Tri-Fusion i historyczna fala nowych domów pod Łodzią</h2>
+                <p class="text-slate-600 mt-2 max-w-4xl leading-relaxed">
+                    Kategoria robotów koszących przechodzi w latach 2025–2027 strukturalną zmianę: zakopywane kable ograniczające ustępują nawigacji hybrydowej (<strong>360° LiDAR + NetRTK + AI Vision</strong>). Podczas gdy elektromarkety ścinają marże w półce poniżej 4 000 zł, najszybciej rosną sprzedaż online (+16,4% CAGR) i zaawansowane modele high-range (+15,55% CAGR) — dokładnie tam, gdzie niezbędne jest wsparcie autoryzowanego specjalisty.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="material-card p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-lg font-bold text-slate-900">Dynamika wzrostu segmentów rynku (CAGR %)</h3>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">Raporty 2025–2026</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-4">
+                            Kanał e-commerce w Europie (<strong>16,40% CAGR</strong>) oraz segment zaawansowany high-range (<strong>15,55% CAGR</strong>) rosną ponad dwukrotnie szybciej niż cały rynek robotów koszących ogółem (7,32% CAGR wg Mordor Intelligence).
+                        </p>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="marketCagrChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="material-card p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-lg font-bold text-slate-900">Krzywa sezonowości popytu vs Alokacja mediów</h3>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-100 text-amber-800">57% popytu: III–VI</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-4">
+                            Wiosna (marzec–czerwiec) koncentruje <strong>57%</strong> rocznego potencjału sprzedaży sprzętu. Zima (październik–luty) to czas niskich stawek CPC i wysokiej marży na przeglądach zimowych oraz <em>Hotelu Zimowym</em>.
+                        </p>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="seasonalityChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="material-card p-5 border-t-4 border-emerald-500">
+                    <div class="text-2xl mb-2">🏡</div>
+                    <div class="text-2xl font-black text-slate-900">313 348 WZ</div>
+                    <div class="text-xs font-bold text-emerald-700 uppercase mt-0.5">+163% r/r w Polsce (2025)</div>
+                    <p class="text-xs text-slate-600 mt-2">Rekordowa liczba decyzji o warunkach zabudowy (w tym <strong>22 738 w woj. łódzkim</strong>, 5. miejsce w kraju) zapowiada falę nowych trawników w latach 2026–2029.</p>
+                </div>
+                <div class="material-card p-5 border-t-4 border-lime-500">
+                    <div class="text-2xl mb-2">📡</div>
+                    <div class="text-2xl font-black text-slate-900">Tri-Fusion</div>
+                    <div class="text-xs font-bold text-lime-700 uppercase mt-0.5">LiDAR + NetRTK + AI Vision</div>
+                    <p class="text-xs text-slate-600 mt-2">Koniec z antenami referencyjnymi na dachu i kopaniem kabli. Przewaga dealera przenosi się na audyt trudnych drzew i konfigurację stref.</p>
+                </div>
+                <div class="material-card p-5 border-t-4 border-amber-500">
+                    <div class="text-2xl mb-2">🏢</div>
+                    <div class="text-2xl font-black text-slate-900">54% firm</div>
+                    <div class="text-xs font-bold text-amber-700 uppercase mt-0.5">Deficyt kadr ogrodniczych</div>
+                    <p class="text-xs text-slate-600 mt-2">Rosnące koszty pracy napędzają popyt B2B (hotele, boiska, strefy przemysłowe) na maszyny 10 000–24 000 m² w leasingu 107%.</p>
+                </div>
+                <div class="material-card p-5 border-t-4 border-sky-500">
+                    <div class="text-2xl mb-2">🦔</div>
+                    <div class="text-2xl font-black text-slate-900">Eko &amp; RaaS</div>
+                    <div class="text-xs font-bold text-sky-700 uppercase mt-0.5">Ochrona zwierząt i najem</div>
+                    <p class="text-xs text-slate-600 mt-2">Europejskie regulacje chroniące jeże nocą (wymóg aktualizacji starego wpisu blogowego) oraz wzrost znaczenia wynajmu i rat 0%.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="konkurencja" class="scroll-mt-20 space-y-8">
+            <div class="border-l-4 border-emerald-600 pl-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Sekcja 03 • Konkurencja, Segmentacja i Ekonomika LTV</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Mapa rynkowa, 7 segmentów klientów oraz dźwignia wartości życiowej (LTV)</h2>
+                <p class="text-slate-600 mt-2 max-w-4xl leading-relaxed">
+                    Lokalnie w Łodzi największą presję wywiera <strong>ZielonoMi</strong> (darmowy pokaz na działce, montaż od 600 zł, ogrzewane zimowanie, otwarte soboty), a ogólnopolsko — <strong>RoboExpert</strong> i <strong>Skoszone</strong>. Największą rezerwą rentowności DemoGarden jest przekształcenie jednorazowego zakupu w 3-letnią pętlę opieki (montaż + przeglądy zimowe + noże własnej marki).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="material-card p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-lg font-bold text-slate-900">Mapa pozycjonowania konkurencji</h3>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Koszyk vs Specjalizacja</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-4">
+                            Rozmiar bąbla odzwierciedla siłę oferty serwisowo-doradczej. DemoGarden zajmuje atrakcyjną przestrzeń wysokiego doradztwa i szerokiej oferty bezprzewodowej, z wyraźnym dystansem do masowych elektromarketów.
+                        </p>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="competitorBubbleChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="material-card p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-lg font-bold text-slate-900">3-letnie LTV: Marża kontrybucyjna netto (zł)</h3>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">Lokalny Łódź: +88,3%</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-4">
+                            Dla robota za 7 500 zł brutto (marża 22%) pierwszy zakup daje <strong>1 121 zł</strong> zysku CM1. Włączenie klienta lokalnego w montaż (999 zł) i coroczny Hotel Zimowy podnosi 3-letni zysk do <strong>2 112 zł netto</strong>.
+                        </p>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="ltvStackedChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="material-card p-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900">Interaktywny przegląd 7 segmentów klientów DemoGarden.pl</h3>
+                        <p class="text-xs text-slate-500 mt-0.5">Wybierz grupę docelową, aby zobaczyć kluczowe bariery zakupowe oraz dedykowaną propozycję wartości.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5" id="segmentFilters">
+                        <button data-seg="all" class="seg-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 text-white transition">Wszystkie (7)</button>
+                        <button data-seg="local" class="seg-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Lokalne Łódź</button>
+                        <button data-seg="national" class="seg-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Ogólnopolskie</button>
+                        <button data-seg="b2b" class="seg-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">B2B &amp; Usługi</button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="segmentCardsGrid">
+                    <div class="seg-card rounded-xl border border-slate-200 p-4 bg-slate-50/70" data-type="local">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-extrabold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded">S1 • Rdzeń Lokalny</span>
+                            <span class="text-xs font-bold text-slate-500">LTV: Bardzo wysokie</span>
+                        </div>
+                        <h4 class="font-bold text-slate-900 text-sm">Właściciel domu w aglomeracji łódzkiej</h4>
+                        <p class="text-xs text-slate-600 mt-1.5"><strong>Potrzeba:</strong> Wolne weekendy i trawnik jak pole golfowe „pod klucz”.<br><strong>Rozwiązanie:</strong> Montaż ze szkoleniem, otwarte soboty w sezonie + Hotel Zimowy.</p>
+                    </div>
+
+                    <div class="seg-card rounded-xl border border-slate-200 p-4 bg-slate-50/70" data-type="national">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-extrabold text-sky-700 bg-sky-100 px-2 py-0.5 rounded">S2 • E-commerce PL</span>
+                            <span class="text-xs font-bold text-slate-500">LTV: Średnio-wysokie</span>
+                        </div>
+                        <h4 class="font-bold text-slate-900 text-sm">Świadomy nabywca DIY („Anty-kablowiec”)</h4>
+                        <p class="text-xs text-slate-600 mt-1.5"><strong>Potrzeba:</strong> Porównanie LiDAR vs RTK i pewne źródło z polskim serwisem.<br><strong>Rozwiązanie:</strong> Testy YT z Poligonu 1 300 m², wysyłka 24–48h, Raty 10x0%.</p>
+                    </div>
+
+                    <div class="seg-card rounded-xl border border-emerald-300 p-4 bg-emerald-50/40" data-type="local">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-extrabold text-lime-800 bg-lime-200 px-2 py-0.5 rounded">S3 • Luka WZ 2025</span>
+                            <span class="text-xs font-bold text-emerald-700">LTV: Maksymalne</span>
+                        </div>
+                        <h4 class="font-bold text-slate-900 text-sm">Nowy inwestor budowlany (22,7 tys. WZ)</h4>
+                        <p class="text-xs text-slate-600 mt-1.5"><strong>Potrzeba:</strong> Zgranie projektu ogrodu, nawadniania i robota przed siewem trawy.<br><strong>Rozwiązanie:</strong> Pakiet <em>„Ogród Bezobsługowy 360°”</em> (demo-partner + [Marka Siostrzana Demo] + DemoGarden).</p>
+                    </div>
+
+                    <div class="seg-card rounded-xl border border-slate-200 p-4 bg-slate-50/70" data-type="national">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-extrabold text-purple-700 bg-purple-100 px-2 py-0.5 rounded">S4 • High-Margin</span>
+                            <span class="text-xs font-bold text-slate-500">Koszyk: 10–25 tys. zł</span>
+                        </div>
+                        <h4 class="font-bold text-slate-900 text-sm">Trudna lub duża posesja (2 000–10 000 m²)</h4>
+                        <p class="text-xs text-slate-600 mt-1.5"><strong>Potrzeba:</strong> Zadrzewione działki i skarpy >35%, gdzie roboty marketowe stają.<br><strong>Rozwiązanie:</strong> Doradca AI [Demo] + weryfikacja wideo trawnika na WhatsApp + napęd AWD.</p>
+                    </div>
+
+                    <div class="seg-card rounded-xl border border-amber-300 p-4 bg-amber-50/40" data-type="b2b">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-extrabold text-amber-800 bg-amber-200 px-2 py-0.5 rounded">S5 • Błękitny Ocean B2B</span>
+                            <span class="text-xs font-bold text-amber-800">Floty: 20–150 tys. zł</span>
+                        </div>
+                        <h4 class="font-bold text-slate-900 text-sm">Hotele, kluby sportowe, firmy i gminy</h4>
+                        <p class="text-xs text-slate-600 mt-1.5"><strong>Potrzeba:</strong> Redukcja kosztów ekip koszących, cisza dla gości i odpis podatkowy.<br><strong>Rozwiązanie:</strong> <em>„Tydzień Ciszy B2B”</em> (pokaz DEMO Terranox/X9) + Leasing 107%.</p>
+                    </div>
+
+                    <div class="seg-card rounded-xl border border-slate-200 p-4 bg-slate-50/70" data-type="b2b">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-extrabold text-rose-700 bg-rose-100 px-2 py-0.5 rounded">S6 • Przejęcie Rynku</span>
+                            <span class="text-xs font-bold text-slate-500">Marża usługowa ~55%</span>
+                        </div>
+                        <h4 class="font-bold text-slate-900 text-sm">„Osierocony” właściciel robota z marketu</h4>
+                        <p class="text-xs text-slate-600 mt-1.5"><strong>Potrzeba:</strong> Utrzymanie 3-letniej gwarancji Segway lub pomoc po błędzie aktualizacji.<br><strong>Rozwiązanie:</strong> Ogólnopolski autoryzowany serwis DHL od 39 zł + zimowe SPA.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="budzet" class="scroll-mt-20 space-y-8">
+            <div class="border-l-4 border-amber-500 pl-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-700">Sekcja 04 • Alokacja Zasobów, Warianty Budżetowe i Kampanie</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Wariant Zrównoważony (19 000 zł/mies.) i 10 projektów kampanii</h2>
+                <p class="text-slate-600 mt-2 max-w-4xl leading-relaxed">
+                    Analiza wrażliwości kosztów pozyskania (Max CAC) pokazuje, że optymalny punkt równowagi między tempem wzrostu a bezpieczeństwem gotówkowym zapewnia <strong>Wariant Zrównoważony (228 000 zł/rok)</strong>. Koncentruje on 80% zasobów na czterech mierzalnych filarach: Google Ads z feedem marżowym, Meta Ads na Doradca AI [Demo], YouTube z Poligonu 1 300 m² oraz automatyzacji CRM.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <div class="lg:col-span-5 material-card p-6 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-1">Podział mediów płatnych (162 000 zł/rok)</h3>
+                        <p class="text-sm text-slate-600 mb-4">
+                            W Wariancie Zrównoważonym <strong>45%</strong> trafia w gorący popyt Google (Search/PMax), <strong>25%</strong> w Meta Ads (Doradca AI [Demo] + DPA), <strong>15%</strong> w wideo YouTube, <strong>10%</strong> w selektywne Allegro Ads (wyłącznie roboty) i <strong>5%</strong> w LinkedIn B2B / lokalne.
+                        </p>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="mediaMixDonutChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 material-card p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                            <h3 class="text-lg font-bold text-slate-900">Porównanie 3 wariantów strategicznych (12 mies.)</h3>
+                            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">Rekomendowany: Wariant 2</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-4">
+                            Wariant 2 osiąga najwyższy wskaźnik efektywności całkowitej (<strong>MER brutto 9,81x</strong>) oraz najniższy koszt pozyskania klienta po uwzględnieniu efektu halo (<strong>Blended CAC 693 zł</strong>).
+                        </p>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="budgetVariantsChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="material-card p-6 bg-slate-900 text-white border-slate-800">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Symulator Parametryczny Unit Economics</span>
+                        <h3 class="text-xl font-extrabold mt-0.5">Szczegóły wybranego wariantu budżetowego</h3>
+                    </div>
+                    <div class="inline-flex rounded-xl bg-slate-800 p-1 border border-slate-700" id="variantSelector">
+                        <button data-var="v1" class="var-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition">1. Ekonomiczny (7 tys./mc)</button>
+                        <button data-var="v2" class="var-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-emerald-500 text-slate-950 shadow transition">2. Zrównoważony (19 tys./mc)</button>
+                        <button data-var="v3" class="var-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition">3. Ekspansywny (41 tys./mc)</button>
+                    </div>
+                </div>
+
+                <div id="variantDetailsPanel" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 pt-6">
+                    <div class="bg-slate-800/80 rounded-xl p-4 border border-slate-700">
+                        <div class="text-xs text-slate-400">Budżet roczny</div>
+                        <div id="vd-annual" class="text-xl font-black text-white mt-1">228 000 zł</div>
+                        <div id="vd-media" class="text-xs text-emerald-400 mt-1">Media: 162 000 zł</div>
+                    </div>
+                    <div class="bg-slate-800/80 rounded-xl p-4 border border-slate-700">
+                        <div class="text-xs text-slate-400">Wspierany przychód</div>
+                        <div id="vd-rev" class="text-xl font-black text-lime-300 mt-1">2,24 mln zł</div>
+                        <div id="vd-orders" class="text-xs text-slate-300 mt-1">~329 zamówień/rok</div>
+                    </div>
+                    <div class="bg-slate-800/80 rounded-xl p-4 border border-slate-700">
+                        <div class="text-xs text-slate-400">Paid CAC / Próg BE</div>
+                        <div id="vd-cac" class="text-xl font-black text-white mt-1">714 zł</div>
+                        <div id="vd-be" class="text-xs text-emerald-400 mt-1">Próg BE: 1 107 zł</div>
+                    </div>
+                    <div class="bg-slate-800/80 rounded-xl p-4 border border-slate-700">
+                        <div class="text-xs text-slate-400">Blended CAC</div>
+                        <div id="vd-bcac" class="text-xl font-black text-white mt-1">693 zł</div>
+                        <div id="vd-ltv" class="text-xs text-lime-300 mt-1">LTV/CAC: 2,24x (&gt;3x Łódź)</div>
+                    </div>
+                    <div class="bg-slate-800/80 rounded-xl p-4 border border-slate-700">
+                        <div class="text-xs text-slate-400">MER Brutto / Netto</div>
+                        <div id="vd-mer" class="text-xl font-black text-emerald-400 mt-1">9,81x</div>
+                        <div id="vd-mernet" class="text-xs text-slate-300 mt-1">Netto: 7,97x</div>
+                    </div>
+                    <div class="bg-slate-800/80 rounded-xl p-4 border border-slate-700">
+                        <div class="text-xs text-slate-400">Zysk CM2 po mktg</div>
+                        <div id="vd-cm2" class="text-xl font-black text-amber-300 mt-1">+136 tys./rok</div>
+                        <div id="vd-risk" class="text-xs text-slate-300 mt-1">Ryzyko: Umiarkowane</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="material-card p-6">
+                <h3 class="text-lg font-bold text-slate-900 mb-1">Architektura 10 dedykowanych kampanii reklamowych (2027)</h3>
+                <p class="text-sm text-slate-600 mb-5">
+                    Zestawienie spójnych projektów obejmujących cały lejek — od budowy świadomości na poligonie 1 300 m², przez pozyskiwanie leadów w Robotomacie, po retencję zimową i B2B.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-3.5 text-xs">
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-extrabold text-emerald-700 mb-1">K1 • Wizerunkowa</div>
+                        <div class="font-bold text-slate-900">Poligon 1 300 m²</div>
+                        <p class="text-slate-600 mt-1">Surowe testy wideo pod drzewami i na skarpach (YT + Reels). Cel: +45% wyszukiwań marki.</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-extrabold text-emerald-700 mb-1">K2 • Sprzedażowa</div>
+                        <div class="font-bold text-slate-900">Google Intent Capture</div>
+                        <p class="text-slate-600 mt-1">Search + Shopping z feedem marżowym (>5 000 zł) i importem rozmów telefonicznych.</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-extrabold text-emerald-700 mb-1">K3 • Lead-Gen AI</div>
+                        <div class="font-bold text-slate-900">Doradca AI [Demo] w 2 minuty</div>
+                        <p class="text-slate-600 mt-1">Meta Ads na quiz doboru + zapis raportu PDF na e-mail (CPL &lt;30 zł, close rate &gt;8%).</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-extrabold text-emerald-700 mb-1">K4 • Edukacyjna</div>
+                        <div class="font-bold text-slate-900">Akademia &amp; Webinary Q&amp;A</div>
+                        <p class="text-slate-600 mt-1">Comiesięczne transmisje live (II–V) z oceną zdjęć działek widzów na żywo.</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-extrabold text-emerald-700 mb-1">K5 • High-Margin</div>
+                        <div class="font-bold text-slate-900">Liga PRO &amp; AWD</div>
+                        <p class="text-slate-600 mt-1">Segway H2, Mammotion Luba 3 AWD, Sunseeker Elite + Raty 10x0% i Leasing 107%.</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-extrabold text-amber-700 mb-1">K6 • Sezonowa</div>
+                        <div class="font-bold text-slate-900">Start III &amp; Uczciwy BF</div>
+                        <p class="text-slate-600 mt-1">Przedsprzedaż montaży przed majówką oraz jesienny Black Week w 100% zgodny z Omnibus.</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-extrabold text-amber-700 mb-1">K7 • Remarketing</div>
+                        <div class="font-bold text-slate-900">Bezpieczny Powrót DPA</div>
+                        <p class="text-slate-600 mt-1">3-etapowe domknięcie obiekcji: wideo WhatsApp trawnika + opinie 4,9★ + Raty 0%.</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-extrabold text-amber-700 mb-1">K8 • Reaktywacja</div>
+                        <div class="font-bold text-slate-900">Zimowe SPA &amp; Hotel</div>
+                        <p class="text-slate-600 mt-1">Przegląd gwarancyjny Segway (DHL od 39 zł) + Ogrzewany Hotel Zimowy w Łodzi.</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-extrabold text-amber-700 mb-1">K9 • Lojalność</div>
+                        <div class="font-bold text-slate-900">Karta Sąsiada &amp; Klub</div>
+                        <p class="text-slate-600 mt-1">200 zł dla sąsiada / 250 zł na serwis dla polecającego + SMS przypomnienia o nożach.</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-300">
+                        <div class="font-extrabold text-emerald-800 mb-1">K10 • Błękitny Ocean</div>
+                        <div class="font-bold text-slate-900">Ogród 360° &amp; Tydzień Ciszy</div>
+                        <p class="text-slate-600 mt-1">Pakiet dla budujących pod Łodzią (test 7 dni za 299 zł) + pokazy DEMO B2B (Terranox/X9).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="wdrozenie" class="scroll-mt-20 space-y-8">
+            <div class="border-l-4 border-slate-900 pl-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-slate-600">Sekcja 05 • Harmonogram Wdrożenia i Dashboard KPI</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Mapa drogowa 12 miesięcy i system pomiaru skuteczności</h2>
+                <p class="text-slate-600 mt-2 max-w-4xl leading-relaxed">
+                    Wdrożenie podzielono na cztery rygorystyczne etapy. Wykorzystujemy okres zimowy (grudzień 2026 – luty 2027) na bezkosztowe dla mediów uporządkowanie prawa, kart produktowych i analityki serwerowej (sGTM + Offline Conversion Import), aby 1 marca 2027 r. ruszyć z pełną mocą w szczyt sezonu.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="material-card p-5 border-t-4 border-red-500 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-extrabold uppercase text-red-600 mb-2">
+                            <span>Faza 1 • Dni 1–30</span>
+                            <span>XII 2026</span>
+                        </div>
+                        <h3 class="text-base font-extrabold text-slate-900 mb-2">Moratorium Compliance &amp; UX</h3>
+                        <ul class="text-xs text-slate-600 space-y-2">
+                            <li>• Naprawa wyliczeń i etykiet <strong>Omnibus</strong> + dodanie <strong>RRSO 0%</strong>.</li>
+                            <li>• Usunięcie pola <strong>hasła klienta</strong> z formularza serwisu WWW.</li>
+                            <li>• Nowy Regulamin (koniec kasowania kont po 30 dniach i martwego ODR).</li>
+                            <li>• Uzupełnienie gwarancji i terminów wysyłki na <strong>TOP 30 robotach</strong>.</li>
+                            <li>• Przechwytywanie e-maila + raport PDF w <strong>Robotomacie AI</strong>.</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-slate-800">
+                        Budżet wdrożenia: ~6–10 tys. zł (jednorazowo)
+                    </div>
+                </div>
+
+                <div class="material-card p-5 border-t-4 border-amber-500 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-extrabold uppercase text-amber-600 mb-2">
+                            <span>Faza 2 • Dni 31–90</span>
+                            <span>I–II 2027</span>
+                        </div>
+                        <h3 class="text-base font-extrabold text-slate-900 mb-2">Analityka, Oferta 2027 &amp; Zespół</h3>
+                        <ul class="text-xs text-slate-600 space-y-2">
+                            <li>• Wdrożenie <strong>GA4 + sGTM + CAPI + Call Tracking + OCI</strong>.</li>
+                            <li>• Szkolenie <strong>2. serwisanta</strong> (zdjęcie ryzyka kluczowej osoby).</li>
+                            <li>• Publikacja pakietów: <em>Opieka 365</em>, <em>Test 7 dni (299 zł)</em>, <em>Ogród 360°</em>.</li>
+                            <li>• Oddzielenie złączek <strong>[Marka Siostrzana Demo]</strong> na Allegro/OLX + czyszczenie NAP.</li>
+                            <li>• Start nagrań z <strong>Poligonu 1 300 m²</strong> (1 dzień zdjęciowy/mc).</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-slate-800">
+                        Bramka gotowości: 28 lutego 2027 r.
+                    </div>
+                </div>
+
+                <div class="material-card p-5 border-t-4 border-emerald-500 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-extrabold uppercase text-emerald-600 mb-2">
+                            <span>Faza 3 • Mies. 3–6</span>
+                            <span>III–V 2027</span>
+                        </div>
+                        <h3 class="text-base font-extrabold text-slate-900 mb-2">Szczyt Wiosenny &amp; Skalowanie</h3>
+                        <ul class="text-xs text-slate-600 space-y-2">
+                            <li>• Pełny start <strong>Kampanii 1–7</strong> (Wariant Zrównoważony: 21–27,5 tys./mc).</li>
+                            <li>• Otwarcie <strong>12 rotacyjnych sobót</strong> showroomu (wt.–sob.) + Dni Otwarte.</li>
+                            <li>• Wdrożenie <strong>Karty Sąsiada</strong> i programu dla 10 architektów w Łodzi.</li>
+                            <li>• Test 2–3 mikroinfluencerów budowlanych (100% zgodności UOKiK).</li>
+                            <li>• Pierwsze pokazy <em>„Tydzień Ciszy B2B”</em> na Terranox / Sunseeker X9.</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-emerald-700">
+                        Cel: Paid ROAS ≥9,5x • 500+ leadów AI
+                    </div>
+                </div>
+
+                <div class="material-card p-5 border-t-4 border-lime-500 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-extrabold uppercase text-lime-700 mb-2">
+                            <span>Faza 4 • Mies. 6–12</span>
+                            <span>VI–XI 2027</span>
+                        </div>
+                        <h3 class="text-base font-extrabold text-slate-900 mb-2">Autorytet GEO &amp; Hotel Zimowy</h3>
+                        <ul class="text-xs text-slate-600 space-y-2">
+                            <li>• Publikacja <em>„Raportu z Poligonu 2027”</em> (Digital PR i cytowalność AI).</li>
+                            <li>• Rozbudowa <strong>Bazy Wiedzy DIY</strong> (kody błędów, instrukcje wymiany noży).</li>
+                            <li>• Start <strong>Ogrzewanego Hotelu Zimowego</strong> (40–50 miejsc) + Kampania SPA.</li>
+                            <li>• <strong>Uczciwy Black Friday</strong> (ceny zamrożone 30 dni wcześniej).</li>
+                            <li>• Audyt kontrolny 0–100 i test inkrementalności <strong>Geo-Lift</strong>.</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-lime-700">
+                        Cel: 200+ przeglądów • Ocena ≥75/100
+                    </div>
+                </div>
+            </div>
+
+            <div class="material-card p-6">
+                <h3 class="text-lg font-bold text-slate-900 mb-4">Kluczowe wskaźniki sukcesu (Dashboard Zarządczy KPI — Horyzont 12 miesięcy)</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+                    <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200">
+                        <div class="text-xs font-bold uppercase text-emerald-700">Efektywność Całkowita</div>
+                        <div class="text-2xl font-black text-slate-900 mt-1">MER ≥ 9,5x</div>
+                        <p class="text-xs text-slate-600 mt-1">Przychód brutto / cały budżet marketingu (MER netto ≥ 7,5–8,0x; POAS ≥ 1,5x).</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-lime-50 border border-lime-200">
+                        <div class="text-xs font-bold uppercase text-lime-700">Lejek Doradca AI [Demo] AI</div>
+                        <div class="text-2xl font-black text-slate-900 mt-1">&gt; 35% / &gt; 8%</div>
+                        <p class="text-xs text-slate-600 mt-1">Ponad 35% użytkowników zostawia e-mail/telefon, a &gt;8–12% leadów konwertuje na zakup.</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-amber-50 border border-amber-200">
+                        <div class="text-xs font-bold uppercase text-amber-700">Retencja Serwisowa</div>
+                        <div class="text-2xl font-black text-slate-900 mt-1">&gt; 70% Łódź</div>
+                        <p class="text-xs text-slate-600 mt-1">Powtarzalność przeglądów zimowych lokalnie (&gt;45% w skali Polski) + 200+ zleceń SPA.</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-sky-50 border border-sky-200">
+                        <div class="text-xs font-bold uppercase text-sky-700">Kapitał Marki i GEO</div>
+                        <div class="text-2xl font-black text-slate-900 mt-1">+50% Brand</div>
+                        <p class="text-xs text-slate-600 mt-1">Wzrost wyszukiwań brandowych oraz obecność w ≥40% odpowiedzi ChatGPT/Gemini/Perplexity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-950 text-slate-400 border-t border-slate-800 py-10 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+            <div>
+                <span class="font-bold text-white">DemoGarden.pl</span> • demo-partner Sp. z o.o. (KRS [zanonimizowany], Łódź / Grunwald)
+            </div>
+            <div class="text-center md:text-right">
+                Opracowanie strategiczne i modele parametryczne na podstawie danych rynkowych 2025–2026 • Wizualizacje: Chart.js (Canvas)
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function wrapLabel(label, maxLen = 16) {
+            if (typeof label !== 'string' || label.length <= maxLen) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + (currentLine ? ' ' : '') + word).length <= maxLen) {
+                    currentLine += (currentLine ? ' ' : '') + word;
+                } else {
+                    if (currentLine) lines.push(currentLine);
+                    currentLine = word;
+                }
+            });
+            if (currentLine) lines.push(currentLine);
+            return lines;
+        }
+
+        const mandatoryTooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        Chart.defaults.font.family = "'Inter', sans-serif";
+        Chart.defaults.color = '#475569';
+
+        const auditLabelsRaw = [
+            'Reputacja, zaufanie i obsługa klienta',
+            'Oferta produktowa i pozycjonowanie cenowe',
+            'SEO, treść i widoczność organiczna',
+            'Retencja, LTV i rozwój B2B / ekosystem',
+            'Tożsamość, USP i architektura marek',
+            'GEO (widoczność w AI / LLM i cytowalność)',
+            'Strona WWW, UX/UI i proces zakupowy',
+            'Media społecznościowe, wideo i budowa marki',
+            'Zgodność prawna i e-commerce compliance',
+            'Kampanie płatne i performance marketing'
+        ];
+        const auditScores = [8.4, 8.2, 7.6, 5.8, 5.5, 5.4, 5.2, 4.2, 3.8, 3.5];
+        const auditColors = auditScores.map(s => s >= 7.5 ? '#10B981' : (s >= 5.0 ? '#F59E0B' : '#EF4444'));
+
+        new Chart(document.getElementById('auditBarChart'), {
+            type: 'bar',
+            data: {
+                labels: auditLabelsRaw.map(l => wrapLabel(l, 22)),
+                datasets: [{
+                    label: 'Ocena (0–10 pkt)',
+                    data: auditScores,
+                    backgroundColor: auditColors,
+                    borderRadius: 6,
+                    barPercentage: 0.72
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        min: 0,
+                        max: 10,
+                        grid: { color: '#E2E8F0' },
+                        ticks: { stepSize: 2 }
+                    },
+                    y: {
+                        grid: { display: false },
+                        ticks: { font: { size: 11, weight: '600' } }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: mandatoryTooltipConfig
+                }
+            }
+        });
+
+        const radarLabelsRaw = [
+            'Reputacja i Serwis',
+            'Oferta i Ceny',
+            'SEO i Treść',
+            'Retencja i LTV',
+            'Tożsamość Marki',
+            'Widoczność GEO AI',
+            'UX i Proces WWW',
+            'Wideo i Social Media',
+            'Compliance Prawne',
+            'Performance Ads'
+        ];
+
+        new Chart(document.getElementById('auditRadarChart'), {
+            type: 'radar',
+            data: {
+                labels: radarLabelsRaw.map(l => wrapLabel(l, 16)),
+                datasets: [
+                    {
+                        label: 'Stan obecny XI 2026 (59,3 pkt)',
+                        data: [8.4, 8.2, 7.6, 5.8, 5.5, 5.4, 5.2, 4.2, 3.8, 3.5],
+                        backgroundColor: 'rgba(245, 158, 11, 0.2)',
+                        borderColor: '#F59E0B',
+                        pointBackgroundColor: '#F59E0B',
+                        borderWidth: 2.5
+                    },
+                    {
+                        label: 'Cel po wdrożeniu XI 2027 (76,5 pkt)',
+                        data: [9.0, 8.6, 8.4, 7.6, 7.5, 7.2, 7.8, 6.8, 8.5, 7.2],
+                        backgroundColor: 'rgba(16, 185, 129, 0.22)',
+                        borderColor: '#10B981',
+                        pointBackgroundColor: '#10B981',
+                        borderWidth: 2.5
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        min: 0,
+                        max: 10,
+                        ticks: { stepSize: 2, backdropColor: 'transparent', font: { size: 10 } },
+                        grid: { color: '#E2E8F0' },
+                        pointLabels: { font: { size: 11, weight: '600' }, color: '#1E293B' }
+                    }
+                },
+                plugins: {
+                    legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 12, weight: '600' } } },
+                    tooltip: mandatoryTooltipConfig
+                }
+            }
+        });
+
+        const marketLabelsRaw = [
+            'Rynek Europy ogółem (Mordor)',
+            'Rynek Europy (IMARC Group)',
+            'Roboty bezprzewodowe Wire-Free',
+            'Segment High-Range Europa',
+            'Kanał sprzedaży Online Europa'
+        ];
+
+        new Chart(document.getElementById('marketCagrChart'), {
+            type: 'bar',
+            data: {
+                labels: marketLabelsRaw.map(l => wrapLabel(l, 16)),
+                datasets: [{
+                    label: 'Średnioroczny wzrost CAGR (%)',
+                    data: [7.32, 9.42, 14.11, 15.55, 16.40],
+                    backgroundColor: ['#64748B', '#0EA5E9', '#84CC16', '#10B981', '#064E3B'],
+                    borderRadius: 8,
+                    barPercentage: 0.6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 20,
+                        grid: { color: '#E2E8F0' },
+                        ticks: { callback: val => val + '%' }
+                    },
+                    x: { grid: { display: false }, ticks: { font: { size: 11, weight: '600' } } }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: mandatoryTooltipConfig
+                }
+            }
+        });
+
+        const monthsLabels = ['Sty', 'Lut', 'Mar', 'Kwi', 'Maj', 'Cze', 'Lip', 'Sie', 'Wrz', 'Paź', 'Lis', 'Gru'];
+        new Chart(document.getElementById('seasonalityChart'), {
+            type: 'line',
+            data: {
+                labels: monthsLabels,
+                datasets: [
+                    {
+                        label: 'Udział rocznego popytu na sprzęt (%)',
+                        data: [3, 5, 11, 16, 18, 12, 8, 6, 6, 6, 5, 4],
+                        borderColor: '#10B981',
+                        backgroundColor: 'rgba(16, 185, 129, 0.18)',
+                        fill: true,
+                        tension: 0.35,
+                        borderWidth: 3,
+                        pointRadius: 4
+                    },
+                    {
+                        label: 'Ważenie budżetu mediowego (tys. zł/mc)',
+                        data: [5.5, 7.5, 15.0, 22.0, 27.5, 21.0, 14.0, 10.0, 9.5, 11.0, 13.5, 5.5],
+                        borderColor: '#F59E0B',
+                        backgroundColor: 'transparent',
+                        borderDash: [5, 5],
+                        tension: 0.35,
+                        borderWidth: 2.5,
+                        pointRadius: 4
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: { color: '#E2E8F0' }
+                    },
+                    x: { grid: { display: false } }
+                },
+                plugins: {
+                    legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11, weight: '600' } } },
+                    tooltip: mandatoryTooltipConfig
+                }
+            }
+        });
+
+        const competitorNamesRaw = [
+            'DemoGarden.pl (Łódź + PL)',
+            'ZielonoMi (Borysew / Łódź)',
+            'RoboExpert.pl (Warszawa)',
+            'Skoszone.pl (Szczecin)',
+            'EasyGrass.pl (B2B Arłamów)',
+            'Media Expert / EURO AGD',
+            'Dealerzy Husqvarna Premium',
+            'Robomaeher.de (Wzorzec DE)'
+        ];
+
+        new Chart(document.getElementById('competitorBubbleChart'), {
+            type: 'bubble',
+            data: {
+                labels: competitorNamesRaw.map(l => wrapLabel(l, 16)),
+                datasets: [{
+                    label: 'Gracze rynkowi',
+                    data: [
+                        { x: 8.2, y: 8.5, r: 16 },
+                        { x: 5.5, y: 7.4, r: 11 },
+                        { x: 8.5, y: 8.0, r: 15 },
+                        { x: 7.8, y: 7.5, r: 14 },
+                        { x: 9.0, y: 7.8, r: 13 },
+                        { x: 4.2, y: 2.5, r: 18 },
+                        { x: 13.5, y: 8.8, r: 15 },
+                        { x: 12.0, y: 9.6, r: 17 }
+                    ],
+                    backgroundColor: [
+                        'rgba(16, 185, 129, 0.85)',
+                        'rgba(132, 204, 22, 0.75)',
+                        'rgba(14, 165, 233, 0.75)',
+                        'rgba(99, 102, 241, 0.75)',
+                        'rgba(245, 158, 11, 0.75)',
+                        'rgba(239, 68, 68, 0.7)',
+                        'rgba(15, 23, 42, 0.75)',
+                        'rgba(5, 150, 105, 0.65)'
+                    ],
+                    borderColor: '#0F172A',
+                    borderWidth: 1.5
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        min: 2,
+                        max: 16,
+                        title: { display: true, text: 'Średni koszyk / półka cenowa (tys. zł)', font: { size: 11, weight: '700' } },
+                        grid: { color: '#E2E8F0' }
+                    },
+                    y: {
+                        min: 1,
+                        max: 10.5,
+                        title: { display: true, text: 'Poziom specjalizacji i serwisu (1–10)', font: { size: 11, weight: '700' } },
+                        grid: { color: '#E2E8F0' }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: mandatoryTooltipConfig
+                }
+            }
+        });
+
+        const ltvLabelsRaw = [
+            'Tylko pierwszy zakup robota (7 500 zł)',
+            'Klient Ogólnopolski PL (3 lata + serwis DHL)',
+            'Klient Lokalny Łódź (3 lata + montaż + Hotel)'
+        ];
+
+        new Chart(document.getElementById('ltvStackedChart'), {
+            type: 'bar',
+            data: {
+                labels: ltvLabelsRaw.map(l => wrapLabel(l, 16)),
+                datasets: [
+                    {
+                        label: 'Marża CM1 z zakupu robota (zł netto)',
+                        data: [1121, 1121, 1121],
+                        backgroundColor: '#064E3B',
+                        borderRadius: 4
+                    },
+                    {
+                        label: 'Montaż lokalny ze szkoleniem (zł netto)',
+                        data: [0, 0, 447],
+                        backgroundColor: '#10B981',
+                        borderRadius: 4
+                    },
+                    {
+                        label: 'Serwis zimowy + noże w 3 lata (zł netto)',
+                        data: [0, 376, 544],
+                        backgroundColor: '#84CC16',
+                        borderRadius: 4
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: { stacked: true, grid: { display: false }, ticks: { font: { size: 11, weight: '600' } } },
+                    y: {
+                        stacked: true,
+                        beginAtZero: true,
+                        max: 2400,
+                        grid: { color: '#E2E8F0' },
+                        ticks: { callback: val => val + ' zł' }
+                    }
+                },
+                plugins: {
+                    legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11, weight: '600' } } },
+                    tooltip: mandatoryTooltipConfig
+                }
+            }
+        });
+
+        const mediaLabelsRaw = [
+            'Google Ads (Search + PMax marżowy)',
+            'Meta Ads (Doradca AI [Demo] + DPA)',
+            'YouTube Ads (Testy z Poligonu)',
+            'Allegro Ads (Selektywnie roboty)',
+            'LinkedIn B2B i działania lokalne'
+        ];
+
+        new Chart(document.getElementById('mediaMixDonutChart'), {
+            type: 'doughnut',
+            data: {
+                labels: mediaLabelsRaw.map(l => wrapLabel(l, 16)),
+                datasets: [{
+                    data: [45, 25, 15, 10, 5],
+                    backgroundColor: ['#064E3B', '#10B981', '#84CC16', '#F59E0B', '#0EA5E9'],
+                    borderWidth: 2,
+                    borderColor: '#FFFFFF'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '62%',
+                plugins: {
+                    legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11, weight: '600' } } },
+                    tooltip: mandatoryTooltipConfig
+                }
+            }
+        });
+
+        const variantLabelsRaw = [
+            'Wariant 1: Ekonomiczny (84 tys./rok)',
+            'Wariant 2: Zrównoważony (228 tys./rok)',
+            'Wariant 3: Ekspansywny (492 tys./rok)'
+        ];
+
+        new Chart(document.getElementById('budgetVariantsChart'), {
+            type: 'bar',
+            data: {
+                labels: variantLabelsRaw.map(l => wrapLabel(l, 16)),
+                datasets: [
+                    {
+                        label: 'Roczny budżet marketingu (tys. zł)',
+                        data: [84, 228, 492],
+                        backgroundColor: '#94A3B8',
+                        borderRadius: 6
+                    },
+                    {
+                        label: 'Zysk CM2 po marketingu (tys. zł/rok)',
+                        data: [23.1, 136.0, 280.3],
+                        backgroundColor: '#10B981',
+                        borderRadius: 6
+                    },
+                    {
+                        label: 'Wspierany przychód brutto (setki tys. zł)',
+                        data: [73.1, 223.7, 452.2],
+                        backgroundColor: '#064E3B',
+                        borderRadius: 6
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: { grid: { display: false }, ticks: { font: { size: 11, weight: '600' } } },
+                    y: { beginAtZero: true, grid: { color: '#E2E8F0' } }
+                },
+                plugins: {
+                    legend: { position: 'bottom', labels: { boxWidth: 11, font: { size: 11, weight: '600' } } },
+                    tooltip: mandatoryTooltipConfig
+                }
+            }
+        });
+
+        const variantsData = {
+            v1: {
+                annual: '84 000 zł',
+                media: 'Media: 54 000 zł',
+                rev: '731 tys. zł',
+                orders: '~118 zamówień/rok',
+                cac: '618 zł',
+                be: 'Próg BE: 909 zł',
+                bcac: '713 zł',
+                ltv: 'LTV/CAC: 1,79x',
+                mer: '8,70x',
+                mernet: 'Netto: 7,07x',
+                cm2: '+23,1 tys./rok',
+                risk: 'Ryzyko: Niskie'
+            },
+            v2: {
+                annual: '228 000 zł',
+                media: 'Media: 162 000 zł',
+                rev: '2,24 mln zł',
+                orders: '~329 zamówień/rok',
+                cac: '714 zł',
+                be: 'Próg BE: 1 107 zł',
+                bcac: '693 zł',
+                ltv: 'LTV/CAC: 2,24x (>3x Łódź)',
+                mer: '9,81x',
+                mernet: 'Netto: 7,97x',
+                cm2: '+136 tys./rok',
+                risk: 'Ryzyko: Umiarkowane'
+            },
+            v3: {
+                annual: '492 000 zł',
+                media: 'Media: 360 000 zł',
+                rev: '4,52 mln zł',
+                orders: '~611 zamówień/rok',
+                cac: '972 zł',
+                be: 'Próg BE: 1 264 zł',
+                bcac: '805 zł',
+                ltv: 'LTV/CAC: 2,20x',
+                mer: '9,19x',
+                mernet: 'Netto: 7,47x',
+                cm2: '+280,3 tys./rok',
+                risk: 'Ryzyko: Wysokie (stock/zespół)'
+            }
+        };
+
+        document.querySelectorAll('.var-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.var-btn').forEach(b => {
+                    b.classList.remove('bg-emerald-500', 'text-slate-950', 'shadow');
+                    b.classList.add('text-slate-300');
+                });
+                btn.classList.add('bg-emerald-500', 'text-slate-950', 'shadow');
+                btn.classList.remove('text-slate-300');
+
+                const d = variantsData[btn.dataset.var];
+                document.getElementById('vd-annual').textContent = d.annual;
+                document.getElementById('vd-media').textContent = d.media;
+                document.getElementById('vd-rev').textContent = d.rev;
+                document.getElementById('vd-orders').textContent = d.orders;
+                document.getElementById('vd-cac').textContent = d.cac;
+                document.getElementById('vd-be').textContent = d.be;
+                document.getElementById('vd-bcac').textContent = d.bcac;
+                document.getElementById('vd-ltv').textContent = d.ltv;
+                document.getElementById('vd-mer').textContent = d.mer;
+                document.getElementById('vd-mernet').textContent = d.mernet;
+                document.getElementById('vd-cm2').textContent = d.cm2;
+                document.getElementById('vd-risk').textContent = d.risk;
+            });
+        });
+
+        document.querySelectorAll('.seg-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.seg-btn').forEach(b => {
+                    b.classList.remove('bg-emerald-600', 'text-white');
+                    b.classList.add('bg-slate-100', 'text-slate-700');
+                });
+                btn.classList.add('bg-emerald-600', 'text-white');
+                btn.classList.remove('bg-slate-100', 'text-slate-700');
+
+                const filter = btn.dataset.seg;
+                document.querySelectorAll('.seg-card').forEach(card => {
+                    if (filter === 'all' || card.dataset.type === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-pill');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 110;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+
+<footer class="mm-demo-footer">
+  <div class="mm-brand-lockup">
+    <img src="../logo_tight.svg" alt="M&M Ai PERFORMANCE">
+    <div class="mm-brand-text">
+      <span class="mm-brand-slogan">„To człowiek jest sterem. AI jest narzędziem.”</span>
+      <span class="mm-brand-sig">~ Martyna &amp; Mateusz • M&amp;M Ai PERFORMANCE</span>
+    </div>
+  </div>
+  <div class="mm-demo-badge-group">
+    <span class="mm-demo-pill">Wersja demonstracyjna ze znakiem wodnym</span>
+    <a href="../strategia.html" class="mm-demo-back">← Powrót do Autorskiego Audytu 360°</a>
+  </div>
+</footer>
+
+</body>
+</html>

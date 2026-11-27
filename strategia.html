@@ -3,77 +3,463 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Strategia Rynkowa & Celowany Rozwój | M&M Ai PERFORMANCE</title>
+    <title>Autorski Audyt 360° — Strategia i audyt | M&amp;M Ai PERFORMANCE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             background-color: #ffffff;
             color: #111827;
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             line-height: 1.6;
-            padding: 3rem 6%;
-            max-width: 800px;
+            padding: 2rem 6% 4rem;
+            max-width: 1000px;
             margin: 0 auto;
+        }
+        .top-nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding-bottom: 1.4rem;
+            margin-bottom: 2.2rem;
+            border-bottom: 1px solid #e5e7eb;
         }
         .back-link {
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            color: #6b7280;
+            color: #4b5563;
             text-decoration: none;
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             font-weight: 600;
-            margin-bottom: 3rem;
             transition: color 0.2s;
         }
         .back-link:hover { color: #000000; }
+        .brand-mini {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            text-decoration: none;
+            color: #111827;
+        }
+        .brand-mini img { height: 42px; width: auto; display: block; }
+        .brand-mini-slogan { font-size: 0.85rem; font-weight: 800; color: #000000; line-height: 1.2; }
+        .brand-mini-sig { font-family: 'Caveat', cursive; font-size: 1.3rem; font-weight: 700; color: #111827; line-height: 1.1; }
+        .hero-head {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+        .signet-badge {
+            width: 88px;
+            height: 88px;
+            border-radius: 20px;
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+            flex-shrink: 0;
+        }
+        .signet-badge svg { width: 100%; height: 100%; display: block; }
         .pill {
             display: inline-block;
             background: #f3f4f6;
             color: #111827;
             padding: 0.35rem 1rem;
             border-radius: 50px;
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             font-weight: 700;
             letter-spacing: 1px;
-            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            margin-bottom: 0.65rem;
         }
-        .icon { font-size: 3rem; margin-bottom: 1rem; }
         h1 {
-            font-size: 2.5rem;
+            font-size: clamp(1.95rem, 3.8vw, 2.7rem);
             font-weight: 800;
-            line-height: 1.2;
-            letter-spacing: -0.5px;
-            margin-bottom: 1.5rem;
+            line-height: 1.15;
+            letter-spacing: -0.6px;
+            color: #000000;
+        }
+        .lead-sub {
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: #111827;
+            margin: 1rem 0 0.75rem;
         }
         p.lead {
-            font-size: 1.25rem;
+            font-size: 1.04rem;
             color: #4b5563;
-            line-height: 1.8;
-            margin-bottom: 2.5rem;
+            line-height: 1.75;
+            margin-bottom: 1.5rem;
+        }
+        .btn-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.85rem;
+            align-items: center;
+            margin-bottom: 2.4rem;
         }
         .btn-contact {
-            display: inline-block;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
             background: #000000;
             color: #ffffff;
-            padding: 0.9rem 2.2rem;
+            padding: 0.9rem 1.85rem;
             border-radius: 8px;
             text-decoration: none;
             font-weight: 700;
-            font-size: 0.95rem;
+            font-size: 0.94rem;
             transition: opacity 0.2s;
         }
-        .btn-contact:hover { opacity: 0.85; }
+        .btn-contact:hover { opacity: 0.86; }
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #ffffff;
+            color: #111827;
+            border: 1px solid #d1d5db;
+            padding: 0.88rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.92rem;
+            transition: background 0.2s;
+        }
+        .btn-secondary:hover { background: #f3f4f6; }
+        h2 {
+            font-size: 1.45rem;
+            font-weight: 800;
+            letter-spacing: -0.3px;
+            color: #000000;
+            margin: 2.6rem 0 1rem;
+        }
+        .section-sub {
+            color: #4b5563;
+            font-size: 0.96rem;
+            margin-bottom: 1.2rem;
+            line-height: 1.65;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        .card {
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 14px;
+            padding: 1.25rem 1.35rem;
+        }
+        .card h3 {
+            font-size: 1.04rem;
+            font-weight: 800;
+            color: #000000;
+            margin-bottom: 0.45rem;
+        }
+        .card p {
+            font-size: 0.9rem;
+            color: #4b5563;
+            line-height: 1.55;
+        }
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 0.95rem;
+        }
+        .module-card {
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 1.1rem 1.25rem;
+            background: #ffffff;
+        }
+        .module-step {
+            font-size: 0.74rem;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            color: #6b7280;
+            margin-bottom: 0.3rem;
+        }
+        .module-card h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #000000;
+            margin-bottom: 0.35rem;
+        }
+        .module-card p {
+            font-size: 0.88rem;
+            color: #4b5563;
+            line-height: 1.55;
+        }
+        .table-wrap {
+            overflow-x: auto;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            margin: 1rem 0 1.4rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.92rem;
+        }
+        th, td {
+            padding: 0.85rem 1rem;
+            border-bottom: 1px solid #e5e7eb;
+            vertical-align: top;
+        }
+        th {
+            background: #f9fafb;
+            font-weight: 800;
+            color: #111827;
+        }
+        tr:last-child td { border-bottom: 0; }
+        .offer-box {
+            background: #f9fafb;
+            border: 1.5px solid #111827;
+            border-radius: 16px;
+            padding: 1.6rem 1.75rem;
+            margin-top: 1rem;
+        }
+        .price-line {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #000000;
+            margin-bottom: 0.35rem;
+        }
+        .offer-list {
+            margin: 0.9rem 0 0 1.25rem;
+            color: #1f2937;
+            font-size: 0.95rem;
+        }
+        .offer-list li { margin-bottom: 0.45rem; }
+        .demo-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 1rem;
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 14px;
+            padding: 1.25rem 1.35rem;
+        }
+        .demo-tag {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #92400e;
+            background: #fef3c7;
+            border: 1px solid #fcd34d;
+            padding: 0.2rem 0.6rem;
+            border-radius: 999px;
+            margin-bottom: 0.5rem;
+        }
+        .cta-footer {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #e5e7eb;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.2rem;
+        }
     </style>
 </head>
 <body>
-    <a href="index.html" class="back-link">← Wróć do strony głównej</a>
-    <div>
-        <div class="icon">🎯</div>
-        <div class="pill">FILAR 03</div>
-        <h1>Strategia Rynkowa & Celowany Rozwój</h1>
-        <p class="lead">Trafianie w sedno potrzeb klienta bez marnowania budżetu. Precyzyjne pozycjonowanie marek produktowych (np. OriginalWax), analiza konkurencji i skuteczne kampanie.</p>
-        <a href="index.html#kontakt" class="btn-contact">Skontaktuj się w sprawie tej usługi</a>
+    <!-- CZYSTY SYMBOL TARCZY Z BROSZURY M&M (mm-target-clean) -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
+        <defs>
+            <mask id="target-arrow-gap">
+                <rect x="0" y="0" width="100" height="100" fill="#ffffff"/>
+                <line x1="43" y1="57" x2="88" y2="12" stroke="#000000" stroke-width="11" stroke-linecap="round"/>
+            </mask>
+            <g id="mm-target-clean">
+                <g mask="url(#target-arrow-gap)" fill="none" stroke="#0d0d1a" stroke-width="4.6">
+                    <circle cx="43" cy="57" r="32"/>
+                    <circle cx="43" cy="57" r="23.2"/>
+                    <circle cx="43" cy="57" r="14.4"/>
+                    <circle cx="43" cy="57" r="5.8"/>
+                </g>
+                <line x1="43" y1="57" x2="77" y2="23" stroke="#0d0d1a" stroke-width="4.8" stroke-linecap="round"/>
+                <polygon points="69,21 69,31 79,31 89,21 79,21 79,11" fill="#0d0d1a"/>
+            </g>
+        </defs>
+    </svg>
+
+    <nav class="top-nav">
+        <a href="index.html" class="back-link">← Wróć do strony głównej</a>
+        <a href="index.html" class="brand-mini">
+            <img src="logo_tight.svg" width="1085" height="1232" alt="M&amp;M Ai PERFORMANCE">
+            <div>
+                <div class="brand-mini-slogan">„To człowiek jest sterem. AI jest narzędziem.”</div>
+                <div class="brand-mini-sig">~ Martyna &amp; Mateusz</div>
+            </div>
+        </a>
+    </nav>
+
+    <div class="hero-head">
+        <div class="signet-badge" aria-hidden="true">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><use href="#mm-target-clean"/></svg>
+        </div>
+        <div>
+            <div class="pill">Filar 03 • Strategia i audyt</div>
+            <h1>Autorski Audyt 360°</h1>
+        </div>
+    </div>
+
+    <p class="lead-sub">Sprawdź, czy Twoja firma jest gotowa na płatny ruch.</p>
+    <p class="lead">
+        Pierwszym krokiem naszej współpracy jest ustalenie, czego naprawdę potrzebuje Twoja firma. Nawet świetna reklama z dużym budżetem może słabo działać, kiedy karta produktu podaje sprzeczne informacje, zakup na telefonie jest trudny albo pomiar pomija zamówienia z rozmów. Sprawdzamy ofertę, stronę, sposób pomiaru i koszty sprzedaży. Jeśli znajdziemy przeszkodę, która może przesądzić o wyniku, wskażemy, co naprawić przed uruchomieniem kampanii.
+    </p>
+
+    <div class="btn-row">
+        <a href="index.html#kontakt" class="btn-contact">Porozmawiajmy o audycie</a>
+        <a href="materialy_ofertowe/MM_Ai_PERFORMANCE_Broszura_Autorski_Audyt.pdf" class="btn-secondary" download>Pobierz broszurę ofertową (PDF)</a>
+    </div>
+
+    <h2>Co sprawdzamy przed wydaniem budżetu</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>Ryzyka, które wymagają reakcji</h3>
+            <p>Przyglądamy się sposobowi prezentowania promocji i rat, formularzom oraz regulaminom. Wskazujemy kwestie do potwierdzenia z osobą odpowiedzialną za zgodność.</p>
+        </div>
+        <div class="card">
+            <h3>Miejsca, w których tracisz sprzedaż</h3>
+            <p>Przechodzimy drogę od reklamy do zakupu lub zapytania. Szukamy problemów na telefonie, niespójności na kartach produktów i luk w pomiarze, również przy kontakcie telefonicznym.</p>
+        </div>
+        <div class="card">
+            <h3>Warunki opłacalnego startu</h3>
+            <p>Sprawdzamy marże, koszty zmienne, wartość klienta w czasie, zapasy i możliwości zespołu. Na tej podstawie określamy, jaki koszt pozyskania firma może udźwignąć i jaką skalę obsłuży.</p>
+        </div>
+    </div>
+
+    <h2>Osiem modułów audytu</h2>
+    <div class="modules-grid">
+        <div class="module-card"><div class="module-step">Moduł 01</div><h3>Firma, strona i ścieżka zakupu</h3><p>Sprawdzamy profil i historię firmy, wydajność strony oraz to, gdzie użytkownik może utknąć w drodze do zakupu lub zapytania.</p></div>
+        <div class="module-card"><div class="module-step">Moduł 02</div><h3>Rynek i konkurencja</h3><p>Porównujemy ofertę, ceny, promocje i opinie o 8–15 konkurentach z rynku lokalnego, krajowego i zagranicznego.</p></div>
+        <div class="module-card"><div class="module-step">Moduł 03</div><h3>Reklamy i komunikacja</h3><p>Przeglądamy publicznie dostępną historię reklam i komunikacji z 24–36 miesięcy, aby wychwycić powtarzalne motywy i luki.</p></div>
+        <div class="module-card"><div class="module-step">Moduł 04</div><h3>Widoczność i reputacja</h3><p>Sprawdzamy, jak markę można znaleźć w wyszukiwarce i odpowiedziach AI oraz co powtarza się w opiniach klientów.</p></div>
+        <div class="module-card"><div class="module-step">Moduł 05</div><h3>Trendy, wymogi i potencjał klientów</h3><p>Analizujemy sezonowość, obszary zgodności do weryfikacji i segmenty o największym potencjale marży oraz wartości klienta w czasie.</p></div>
+        <div class="module-card"><div class="module-step">Moduł 06</div><h3>Kanały i pomysły na kampanie</h3><p>Oceniamy 14 kanałów i przygotowujemy co najmniej 10 koncepcji. Określamy cele, pomysły na kreacje, wskaźniki, ryzyka i warunki zwiększania budżetu.</p></div>
+        <div class="module-card"><div class="module-step">Moduł 07</div><h3>Budżet, rentowność i pomiar</h3><p>Porównujemy trzy scenariusze, wyznaczamy próg opłacalności i projektujemy śledzenie konwersji oraz sposób testowania.</p></div>
+        <div class="module-card"><div class="module-step">Moduł 08</div><h3>Ocena i plan działania</h3><p>Podsumowujemy mocne i słabe strony, porządkujemy priorytety i rozpisujemy działania na 7, 30 i 90 dni oraz na 6 i 12 miesięcy.</p></div>
+    </div>
+
+    <h2>Ocena gotowości do kampanii</h2>
+    <p class="section-sub">
+        Oceniamy 10 obszarów, każdy w skali 0–10. Sprawdzamy ofertę, stronę i ścieżkę użytkownika, zgodność, pomiar, procesy, AI i automatyzacje, reklamy, widoczność w wyszukiwarce i odpowiedziach AI, kreacje oraz wartość klienta w czasie. Łączny wynik wskazuje kolejny krok.
+    </p>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr><th>Wynik</th><th>Ocena</th><th>Kolejny krok</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>0–40 pkt</strong></td><td>Blokada wzrostu</td><td>Wstrzymaj kampanię i usuń przeszkody w sprzedaży oraz pomiarze.</td></tr>
+                <tr><td><strong>41–60 pkt</strong></td><td>Wymaga korekty</td><td>Zweryfikuj i popraw wskazane obszary przed zwiększeniem budżetu.</td></tr>
+                <tr><td><strong>61–80 pkt</strong></td><td>Dobre fundamenty</td><td>Zacznij od testów i zwiększaj budżet po sprawdzeniu wyników.</td></tr>
+                <tr><td><strong>81–100 pkt</strong></td><td>Gotowość do skalowania</td><td>Oceń wariant ekspansywny pod kątem marży, zapasów i możliwości zespołu.</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>Pierwsze 30 dni po audycie</h2>
+    <p class="section-sub">
+        Najpierw wyjaśniamy kwestie zgodności, poprawiamy błędy na kartach produktów i sprawdzamy, czy pomiar rejestruje zakupy, zapytania i konwersje telefoniczne. To priorytety planu na dni 1–30. Płatny ruch zwiększamy po zamknięciu krytycznych problemów i sprawdzeniu wyników testu.
+    </p>
+
+    <h2>Licznik Zysku przy Skali Inwestycji</h2>
+    <p class="section-sub">
+        Porównaj trzy warianty i sprawdź, jaki koszt pozyskania klienta wytrzyma Twój model sprzedaży. Punktem odniesienia jest budżet wejścia.
+    </p>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr><th>Skala</th><th>Wariant</th><th>Co sprawdzamy</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>1×</strong></td><td>Ekonomiczny</td><td>Czy kampania w wyszukiwarce pozyskuje klientów poniżej progu opłacalności.</td></tr>
+                <tr><td><strong>ok. 3×</strong></td><td>Zrównoważony</td><td>Jak poszerzenie kampanii o wideo i ponowne dotarcie do zainteresowanych wpływa na koszt pozyskania i wartość sprzedaży.</td></tr>
+                <tr><td><strong>ok. 7×</strong></td><td>Ekspansywny</td><td>Czy sprzedaż ogólnopolska lub B2B uzasadnia większe wydatki przy dostępnych zapasach i możliwościach zespołu.</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <p class="section-sub">
+        <strong>CM1</strong> to przychód po odjęciu VAT, kosztu towaru i pozostałych kosztów zmiennych. <strong>CM2</strong> pokazuje, ile z CM1 zostaje po odjęciu kosztów marketingu ujętych w modelu. Wspólnie ustalamy dane wejściowe i sprawdzamy, jak zmiana marży lub kosztu pozyskania wpływa na wynik. Skale 1×, ok. 3× i ok. 7× służą do porównania scenariuszy. Rekomendacja budżetu zależy od danych firmy i wyników testu.
+    </p>
+
+    <h2>Cena i zakres oferty</h2>
+    <div class="offer-box">
+        <div class="price-line">999 zł netto za Autorski Audyt 360°</div>
+        <p>To limitowana oferta na start dla nowych klientów. W cenie otrzymasz:</p>
+        <ul class="offer-list">
+            <li><strong>Raport PDF na własność</strong> do zachowania i wykorzystania przez Twój zespół.</li>
+            <li><strong>14 dni dostępu online</strong> do interaktywnej prezentacji wyników (szybka infografika oraz rozbudowany serwis wyników).</li>
+            <li><strong>Omówienie wyników i priorytetów</strong> na spotkaniu online lub na żywo, jeśli zaprosisz nas na spotkanie.</li>
+        </ul>
+    </div>
+
+    <h2>Zobacz przykładowe raporty (wersje demonstracyjne)</h2>
+    <p class="section-sub">
+        Poniżej możesz obejrzeć zanonimizowane materiały demonstracyjne opatrzone znakiem wodnym oraz pobrać broszurę ofertową:
+    </p>
+    <div class="grid-3">
+        <div class="demo-card">
+            <div>
+                <span class="demo-tag">Wersja demo • Zanonimizowana</span>
+                <h3>Szybka infografika interaktywna</h3>
+                <p>Zwięzłe podsumowanie oceny 59,3 / 100 pkt (projekcja do 76,5 pkt), dynamiki rynkowej i bramki bezpieczeństwa prawnego.</p>
+            </div>
+            <a href="materialy_ofertowe/Przykladowy_Raport_Infografika_Demo.html" class="btn-secondary">Otwórz infografikę demo →</a>
+        </div>
+        <div class="demo-card">
+            <div>
+                <span class="demo-tag">Wersja demo • Zanonimizowana</span>
+                <h3>Interaktywny serwis z wynikami</h3>
+                <p>Rozbudowany kokpit audytowy: 3-letnie LTV (+88,3% w wariancie lokalnym), 3 warianty budżetowe, symulator CM1/CM2 i harmonogram 12M.</p>
+            </div>
+            <a href="materialy_ofertowe/Przykladowy_Raport_Serwis_Demo.html" class="btn-secondary">Otwórz serwis demo →</a>
+        </div>
+        <div class="demo-card">
+            <div>
+                <span class="demo-tag">PDF demo • 6 stron • Znak wodny</span>
+                <h3>Przykładowy raport audytowy (PDF)</h3>
+                <p>Zanonimizowany fragment raportu PDF (okładka, pełny spis treści 18 rozdziałów oraz pierwsze 4 strony z tabelą zarządczą) ze znakiem wodnym.</p>
+            </div>
+            <a href="materialy_ofertowe/Przykladowy_Raport_Audyt_360_Demo_PRO.pdf" class="btn-secondary" download>Pobierz próbkę PDF (demo)</a>
+        </div>
+    </div>
+
+    <h2>Omówmy, od czego zacząć</h2>
+    <p class="section-sub">
+        Na wstępnej 30-minutowej rozmowie ustalimy cel biznesowy i dostępność danych. Powiemy, co warto sprawdzić w pierwszej kolejności.
+    </p>
+
+    <div class="cta-footer">
+        <div class="btn-row" style="margin-bottom:0;">
+            <a href="index.html#kontakt" class="btn-contact">Zapytaj o audyt</a>
+            <a href="materialy_ofertowe/MM_Ai_PERFORMANCE_Broszura_Autorski_Audyt.pdf" class="btn-secondary" download>Pobierz broszurę (PDF)</a>
+        </div>
+        <div class="brand-mini">
+            <img src="logo_tight.svg" width="1085" height="1232" alt="M&amp;M Ai PERFORMANCE">
+            <div>
+                <div class="brand-mini-slogan">„To człowiek jest sterem. AI jest narzędziem.”</div>
+                <div class="brand-mini-sig">~ Martyna &amp; Mateusz</div>
+            </div>
+        </div>
     </div>
 </body>
 </html>
